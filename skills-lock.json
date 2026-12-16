@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "japanese-humanizer": {
+      "commit": "09bb6c69a2f671f6c3223fab093fd023c61d5c84",
+      "computedHash": "7650aa8ed98113e934263141a2551fc1a8659f764f68b41f5c6e872aed233777",
+      "skillPath": "plugins/japanese-humanizer/skills/japanese-humanizer/SKILL.md",
+      "source": "geonwoo-jeong/japanese-humanizer",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
